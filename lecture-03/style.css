@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Noto Sans Georgian", Sylfaen, Arial, sans-serif;
+    color: #333333;
+    line-height: 1.6;
+}
+
+h1 {
+    color: #1a5276;
+    /* სათაური ლურჯი იქნება, დანარჩენი ტექსტი ნაცრისფერი */
+}
+
+
+
+h1,
+h2 {
+    color: rgb(16, 79, 118);
+    /* RGB: მუქი ლურჯი სათაურები */
+}
+
+h1 {
+    font-size: 32px;
+    color: rgb(26, 82, 118);
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 22px;
+    color: #1a5276;
+    margin-top: 25px;
+    margin-bottom: 8px;
+    border-bottom: 2px solid #1a5276;
+    /* ხაზი სათაურის ქვეშ */
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+blockquote {
+    font-style: italic;
+    margin: 15px 0;
+    padding: 10px 15px;
+    border-left: 4px solid #1a5276;
+    /* ზოლი მარცხნივ */
+    background-color: #f2f6f9;
+}
+
+h1 {
+    text-align: center;
+}
+
+.article-intro {
+    font-size: 18px;
+    font-style: italic;
+}
+
+.sae-quote {
+    color: rgb(227, 76, 38);
+}
+
+h1 {
+    color: #1a5276;
+}
+
+/* კონფლიქტი: h1-ის ფერს ორი სელექტორი ადგენს — h1 (ტეგი) და #main-title (id).
+   იგებს #main-title, რადგან id-ის სპეციფიკურობა ტეგისაზე მაღალია,
+   ამიტომ სათაური წითელი იქნება, თუმცა h1-ის წესი ლურჯს ითხოვს. */
+#main-title {
+    color: rgb(227, 76, 38);
+}
