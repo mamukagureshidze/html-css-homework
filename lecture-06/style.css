@@ -1,0 +1,84 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== ფოტო ===== */
+.profile-photo {
+    width: 150px;
+    /* ფოტოს სიგანე */
+    height: 150px;
+    /* ფოტოს სიმაღლე */
+    object-fit: cover;
+    object-position: 60% center;
+    /* წრე ფოტოზე მარჯვნივ „გადაიწევა“ */
+    /* ფოტო არ დაიჭყლიტება, ზედმეტი მოიჭრება */
+    border-radius: 50%;
+    /* მრგვალი ფოტო */
+    border: 3px dashed #1a5276;
+    /* dashed ჩარჩო — დავალების მოთხოვნა */
+}
+
+/* ===== BODY: მემკვიდრეობით გადადის ყველა ელემენტზე ===== */
+body {
+    font-family: "Noto Sans Georgian", Sylfaen, Arial, sans-serif;
+    color: #333333;
+    background-color: #eef2f5;
+}
+
+/* ===== ბარათი ===== */
+.profile-card {
+    width: 90%;
+    /* ტელეფონზე ეკრანის 90% */
+    max-width: 400px;
+    /* დიდ ეკრანზე 400px-ზე მეტი არ იქნება */
+    margin: 50px auto;
+    /* ზემოთ/ქვემოთ 50px, გვერდებზე ცენტრში */
+    padding: 2rem;
+    /* შიდა დაშორება rem-ში */
+    border: 2px solid #1a5276;
+    /* border shorthand: სისქე · სტილი · ფერი */
+    border-radius: 16px;
+    /* მომრგვალებული კუთხეები */
+    background-color: #ffffff;
+    text-align: center;
+    /* ყველაფერი ცენტრში */
+}
+
+/* ===== სახელი, როლი, ბიო ===== */
+.profile-name {
+    font-size: 1.8rem;
+    /* font-size rem-ში */
+    color: #1a5276;
+    margin-top: 1rem;
+}
+
+.profile-role {
+    font-size: 1rem;
+    color: rgb(227, 76, 38);
+    margin-bottom: 1rem;
+}
+
+.profile-bio {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+/* ===== ღილაკები ===== */
+.profile-btn {
+    display: inline-block;
+    /* a ხაზოვანია: ასე padding და margin სრულად იმუშავებს */
+    padding: 0.6rem 1.2rem;
+    /* ზემოთ/ქვემოთ · გვერდებზე */
+    margin: 0.3rem;
+    font-size: 1rem;
+    color: #ffffff;
+    background-color: #1a5276;
+    border: 2px solid #1a5276;
+    border-radius: 8px;
+    text-decoration: none;
+    /* ბმულის ხაზგასმის მოხსნა */
+}
